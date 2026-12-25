@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-vHYAdbm5S5R26EWkxcDvjAPhNU7ZDe+W/6OM589U8A4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Private page</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#071a3e">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/bricolage-grotesque-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.lock { display: grid; gap: 1rem; max-width: 30rem; }
+.lock[hidden] { display: none; }
+.lock label { font-family: var(--font-display); }
+.lock .code { width: 100%; min-height: 3rem; padding: 0.6rem 1.1rem; border: 1px solid var(--line); border-radius: 0.9rem; background: var(--panel); color: var(--ink); font: 400 1.1rem/1.3 var(--font-display); }
+.lock .code:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(28, 105, 212, 0.35); }
+.lock .keep { display: flex; align-items: center; gap: 0.7rem; min-height: 2.75rem; }
+.lock .keep input { flex: none; width: 1.35rem; height: 1.35rem; margin: 0; accent-color: var(--fill); }
+.lock button { border: 0; min-height: 3rem; justify-content: center; cursor: pointer; }
+.lock button:disabled { opacity: 0.6; cursor: default; }
+.lock-msg { margin: 0; min-height: 1.6em; max-width: 30rem; color: #ffb4a8; }
+</style>
+</head>
+<body class="pro">
+<header class="topbar"><div class="wrap">
+  <a class="mark" href="/">telesdeamorim<span>.com</span></a>
+</div></header>
+<main>
+<section class="hero wrap pro-hero">
+  <h1>Private page</h1>
+  <div class="rule" aria-hidden="true"></div>
+  <noscript><p class="lede">This page needs JavaScript to open.</p></noscript>
+  <form class="lock" id="unlock" data-src="data.bin?v=112f4cbbb27a" autocomplete="off" novalidate hidden>
+    <label for="code">Access code</label>
+    <input class="code" id="code" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-describedby="message">
+    <label class="keep"><input type="checkbox" id="keep"> Remember on this device</label>
+    <button class="pro-btn" id="open" type="submit">Open</button>
+  </form>
+  <div class="lock" id="saved" hidden>
+    <button class="pro-btn" id="continue" type="button">Continue</button>
+    <button class="pro-btn pro-btn-alt" id="forget" type="button">Forget the code on this device</button>
+  </div>
+  <p class="lock-msg" id="message" role="alert"></p>
+</section>
+</main>
+<script src="unlock.js?v=d06464910465"></script>
+</body>
+</html>
