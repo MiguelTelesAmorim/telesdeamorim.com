@@ -205,7 +205,7 @@ html:has(.subnav) { scroll-padding-top: 6.5rem; }
 .sec-label { margin: 0; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
 .index-grid { columns: 4 13rem; column-gap: 2.25rem; }
 .index-grid > div { margin-bottom: 1.6rem; }
-.index-grid h3 { margin: 0 0 0.5rem; font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; break-after: avoid; }
+.index-grid h2 { margin: 0 0 0.5rem; font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; break-after: avoid; }
 .index-grid ul { list-style: none; margin: 0; padding: 0; }
 .index-grid li { break-inside: avoid; }
 .index-grid a {
